@@ -154,6 +154,13 @@ menu	Macros	Makrolar
 	Check for Updates…	Güncellemeleri Denetle…
 
 # Settings
+	Reset to defaults	Varsayılanlara sıfırla
+	Puts every setting back as it came	Her ayarı ilk haline döndürür
+	Close the settings	Ayarları kapat
+	Follow system: on	Sistemi izle: açık
+	Follow system: off	Sistemi izle: kapalı
+	Follow system for {name}	{name} için sistemi izle
+	{name} follows the system: as the operating system's own accessibility setting says, and whenever it changes	{name} sistemi izler: işletim sisteminin kendi erişilebilirlik ayarına göre ve değiştikçe güncellenir
 	MIDI	MIDI
 	Keyboard	Klavye
 	{caption} settings	{caption} ayarları
@@ -190,10 +197,13 @@ menu	Macros	Makrolar
 	Nothing opened or saved yet	Henüz açılan veya kaydedilen bir şey yok
 	Show this window when LoopCraft starts without a project	LoopCraft projesiz başladığında bu pencereyi göster
 	Show welcome on start	Başlangıçta hoş geldiniz ekranını göster
-	First Light: a bright, melodic sketch	First Light: parlak, melodik bir taslak
-	After Hours: warm Rhodes and vinyl crackle	After Hours: sıcak Rhodes ve plak çıtırtısı
-	Tide Pools: ambient polyrhythms	Tide Pools: ambiyans poliritimleri
-	Rainy Window: lo-fi chillhop beat	Rainy Window: lo-fi chillhop ritmi
-	Manual & Tutorials	Kılavuz ve Eğitimler
-	Community Discord	Topluluk Discord'u
-	LoopCraft Website	LoopCraft Web Sitesi
+	Step drums, a bass, chords, a lead and an arpeggio	Adım davullar, bas, akorlar, solo ve arpej
+	House in C minor: a sidechained bass line and a pumping pad	Do minörde house: sidechain bas hattı ve pompalayan pad
+	A swung lo-fi beat: worn keys, strings and vinyl hiss	Swing lo-fi ritim: yıpranmış tuşlar, yaylılar ve plak hışırtısı
+	Ambient in 6/8: wavetable pads, arpeggiated mallets, a hall	6/8 ambiyans: wavetable padler, arpejli tokmaklar, yankı salonu
+	LoopCraft website	LoopCraft web sitesi
+	All Crafting Apps	Tüm Crafting Uygulamaları
+	LoopCraft on GitHub	GitHub'da LoopCraft
+	Help index	Yardım dizini
+	What's new	Yenilikler
+	Tutorials	Eğitimler
