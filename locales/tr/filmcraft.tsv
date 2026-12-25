@@ -929,7 +929,7 @@
 	Drag to scroll the timeline.	Zaman çizgisini kaydırmak için sürükleyin.
 	Drag: move · Alt-click: smooth/corner · Cmd-click: delete	Sürükle: taşı · Alt-tıkla: yumuşat/köşe · Cmd-tıkla: sil
 	Drag: move · Alt-click: smooth/corner · Ctrl-click: delete	Sürükle: taşı · Alt-tıkla: yumuşat/köşe · Ctrl-tıkla: sil
-	Drive	Sürüm
+	Drive	Drive
 	Drop media here to create sequence.	Sekans oluşturmak için medyayı buraya bırakın.
 	Dry	Kuru
 	Dry Out	Kuru Çıkış
@@ -1193,8 +1193,8 @@
 	For color management parameters, go to the Settings tab in the Color Grading panel.	Renk yönetimi parametreleri için Renk Derecelendirme panelindeki Ayarlar sekmesini açın.
 	Forest	Orman Yeşili
 	Format and size	Biçim ve boyut
-	Four Scopes (RGB, 8 bit)	Dört Kapsam (RGB, 8 bit)
-	Four Scopes (YUV, float, no clamp)	Dört Kapsam (YUV, kayan nokta, sınırlamasız)
+	Four Scopes (RGB, 8 bit)	Dört Ölçüm (RGB, 8 bit)
+	Four Scopes (YUV, float, no clamp)	Dört Ölçüm (YUV, kayan nokta, sınırlamasız)
 	Fractal Influence	Fraktal Etkisi
 	Fractal Type	Fraktal Türü
 	Frame	Kare
